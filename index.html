@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Standard Calculator</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="calculator">
+
+<input type="text" id="display" readonly>
+
+<br>
+
+<button onclick="pressNumber(7)">7</button>
+<button onclick="pressNumber(8)">8</button>
+<button onclick="pressNumber(9)">9</button>
+<button onclick="setOperator('+')">+</button>
+
+<br>
+
+<button onclick="pressNumber(4)">4</button>
+<button onclick="pressNumber(5)">5</button>
+<button onclick="pressNumber(6)">6</button>
+<button onclick="setOperator('-')">-</button>
+
+<br>
+
+<button onclick="pressNumber(1)">1</button>
+<button onclick="pressNumber(2)">2</button>
+<button onclick="pressNumber(3)">3</button>
+<button onclick="setOperator('*')">*</button>
+
+<br>
+
+<button onclick="developer()">A</button>
+<button onclick="pressNumber(0)">0</button>
+<button onclick="application()">B</button>
+<button onclick="setOperator('/')">/</button>
+
+<br>
+
+<button onclick="calculate()">=</button>
+
+<br><br>
+
+<button class="clear" onclick="clearDisplay()">Clear</button>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
